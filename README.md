@@ -4,7 +4,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=800&color=7F77DD&center=true&vCenter=true&width=520&lines=Hey%2C+I'm+Lesley+%F0%9F%91%8B;Welcome+to+my+commit+city;Every+building+is+a+day+of+code;Backend+%C2%B7+open+source+%C2%B7+coffee" alt="Typing intro" />
 </a>
 
-<br/>
+### Hi, I'm Lesley 👾
+
+I like making computers do slightly unnecessary things.<br/>
+Right now: AI experiments, robotics rabbit holes and Django packages nobody asked for (but somebody needed).
+
+Scroll down to see the city those commits built.
 
 <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Lesley's 3D commit city" width="100%" />
 
