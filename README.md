@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lesley-ayemi&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" width="100%" />
+<img src="./profile-3d-contrib/activity-graph.svg" alt="Activity graph" width="100%" />
 
 <br/>
 
